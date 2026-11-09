@@ -2,9 +2,11 @@ name: CI & Build Verification
 
 on:
   pull_request:
+    paths-ignore: ["**.md", "docs/**", "LICENSE"]
     branches:
       - main
   push:
+    paths-ignore: ["**.md", "docs/**", "LICENSE"]
     branches-ignore:
       - main
   workflow_dispatch:
