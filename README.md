@@ -1,198 +1,139 @@
-# 🏛️ O.C.T.A. — Omni Clarified Technical Atlas
-### *The Ultimate Engineering, DevOps Second Brain & Re-explained Documentation Hub*
+# O.C.T.A. — Omni Clarified Technical Atlas
 
-<p align="center">
-  <a href="https://github.com/pedroiff0/devops-guide/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge" alt="License: MIT"></a>
-  <a href="https://quartz.jzhao.xyz/"><img src="https://img.shields.io/badge/Engine-Quartz%20v4-black?style=for-the-badge&logo=quartz" alt="Quartz v4"></a>
-  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-%3E%3D22-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js 22+"></a>
-  <a href="https://octa.phrandrade.com"><img src="https://img.shields.io/badge/Domain-octa.phrandrade.com-blueviolet?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Custom Domain"></a>
-  <a href="https://www.conventionalcommits.org/"><img src="https://img.shields.io/badge/Commits-Conventional%201.0.0-FE5196?style=for-the-badge&logo=git" alt="Conventional Commits"></a>
-  <img src="https://img.shields.io/badge/Languages-PT--BR%20%7C%20EN--US-informational?style=for-the-badge" alt="Bilingual">
-</p>
+[![CI](https://github.com/pedroiff0/devops-guide/actions/workflows/ci.yml/badge.svg)](https://github.com/pedroiff0/devops-guide/actions/workflows/ci.yml)
+[![Licença](https://img.shields.io/github/license/pedroiff0/devops-guide)](LICENSE)
+[![Estrelas](https://img.shields.io/github/stars/pedroiff0/devops-guide?style=flat&logo=github)](https://github.com/pedroiff0/devops-guide/stargazers)
+[![Status](https://img.shields.io/badge/status-ativo-informational)](#status-e-próximos-passos)
 
-<p align="center">
-  <strong>🌐 <a href="https://octa.phrandrade.com">Acesse a Plataforma Online / Access Live Digital Garden: octa.phrandrade.com</a></strong>
-</p>
+Jardim digital bilíngue (PT-BR e EN-US) de engenharia e DevOps, publicado em [octa.phrandrade.com](https://octa.phrandrade.com) com Quartz v4: guias de Git e GitHub, Docker, Cloudflare, Claude, Hermes Agent, Lovable e OceanGate.
 
----
+Este projeto faz parte do [portfólio](https://portfolio.phrandrade.com/#devops-guide) de Pedro Rocha.
 
-## 🌟 Sobre o Projeto / About The Project
+## Sumário
 
-Documentações técnicas oficiais costumam ser densas, dispersas ou puramente descritivas. O **O.C.T.A. (Omni Clarified Technical Atlas)** é um **Segundo Cérebro aberto (Digital Garden)** concebido para ser o "atlas unificado de todos os outros guias": estruturado em tópicos, subtópicos e subsubtópicos aprofundados, ricamente exemplificados com casos reais de engenharia, referências cruzadas no grafo, links externos e suporte bilíngue nativo.
+- [Por que existe](#por-que-existe)
+- [Funcionalidades](#funcionalidades)
+- [Tecnologias](#tecnologias)
+- [Instalação](#instalação)
+- [Como usar](#como-usar)
+- [Personalização](#personalização)
+- [Como funciona](#como-funciona)
+- [Trabalhando no projeto](#trabalhando-no-projeto)
+- [Status e próximos passos](#status-e-próximos-passos)
+- [Contribuindo e suporte](#contribuindo-e-suporte)
+- [Autores](#autores)
+- [Licença](#licença)
 
-### 🎯 Principais Destaques:
-- 🇧🇷 / 🇺🇸 **100% Bilíngue**: Navegação completa espelhada em **Português (PT-BR)** e **Inglês (EN-US)** com alternância instantânea de idioma sem quebra de rota.
-- 🕸️ **Grafo de Conhecimento Interativo**: Visualização em rede D3 mapeando interconexões conceituais entre ferramentas, protocolos e padrões.
-- 🐙 **Módulo GitHub Completo**: De comandos atômicos do Git a pipelines de CI/CD, governança de PRs, SonarCloud, Snyk e GitHub Pages.
-- 🚀 **Ecossistemas em Expansão**: Hubs dedicados na barra lateral para Docker, Cloudflare, Claude (Anthropic), Hermes Agent, Lovable e OceanGate / OpenGate.
-- 🤖 **Agentic Skills Nativas**: Diretório de skills padronizadas para agentes autônomos (Antigravity, Claude Code, Hermes).
+## Por que existe
 
----
+A documentação oficial costuma ser densa, dispersa ou só descritiva. O O.C.T.A. reúne, em tópicos e subtópicos com exemplos reais, o que uso no dia a dia, com links cruzados entre ferramentas e protocolos.
 
-## 🧭 Pilares do Conhecimento / Knowledge Pillars
+## Funcionalidades
 
-```mermaid
-graph TD
-    Hub["🏛️ O.C.T.A. Atlas (octa.phrandrade.com)"]
-    Hub --> GitHub["🐙 GitHub & Git Guide (Completo)"]
-    Hub --> Docker["🐳 Docker & Containers"]
-    Hub --> Cloudflare["⚡ Cloudflare Ecosystem"]
-    Hub --> Claude["🤖 Claude & AI Engineering"]
-    Hub --> Hermes["🦅 Hermes Agent & Skills"]
-    Hub --> Lovable["💖 Lovable Full-Stack"]
-    Hub --> OceanGate["🌊 OceanGate / OpenGate"]
+- Conteúdo espelhado em português (`content/pt-br/`) e inglês (`content/en/`), com troca de idioma sem quebrar a rota.
+- Grafo de conhecimento interativo com as relações entre ferramentas e padrões.
+- Módulo GitHub completo: Git, Conventional Commits, GitHub Flow, Actions, Snyk, SonarCloud, CLI e Pages.
+- Hubs em expansão: Docker, Cloudflare, Claude, Hermes Agent, Lovable e OceanGate.
+- Skills para agentes (`skills/`) que padronizam escrita, grafo e manutenção do site.
+- Validadores de mensagem de commit e de simetria bilíngue dos slugs.
 
-    GitHub --> G1["Git Essentials & Internals"]
-    GitHub --> G2["Conventional Commits 1.0.0"]
-    GitHub --> G3["GitHub Flow & Governance"]
-    GitHub --> G4["GitHub Actions & CI/CD"]
-    GitHub --> G5["Security: Snyk & SonarCloud"]
-    GitHub --> G6["Quartz v4 & Pages"]
-    GitHub --> G7["GitHub CLI & APIs"]
-```
+## Tecnologias
 
-| Pilar | Descrição & Escopo | Status |
-| :--- | :--- | :--- |
-| **🐙 GitHub & Git** | Commits semânticos, fluxos de PR, CI/CD Actions, Snyk, SonarCloud, CLI e Quartz. | 🟢 **Completo** |
-| **🐳 Docker** | Virtualização de processos, Dockerfile multi-stage, Docker Compose, redes e volumes. | 🟡 *Em Expansão* |
-| **⚡ Cloudflare** | Workers V8 Isolates, Pages, Zero Trust, Tunnels (`cloudflared`), R2 Storage e DNS. | 🟡 *Em Expansão* |
-| **🤖 Claude & IA** | Prompt Engineering estruturado, context windows de 200k+ tokens, Claude Code e MCP. | 🟡 *Em Expansão* |
-| **🦅 Hermes Agent** | Criação de skills modulares, automação de repositórios e integração de ferramentas. | 🟡 *Em Expansão* |
-| **💖 Lovable** | Prototipagem full-stack acelerada, arquitetura React + Supabase e sincronização Git. | 🟡 *Em Expansão* |
-| **🌊 OceanGate** | API Gateways de alta vazão, roteamento de borda, rate limiting e resiliência. | 🟡 *Em Expansão* |
+## Tecnologias
 
----
-
-## ⚡ Início Rápido / Quick Start
+## Instalação
 
 ### Pré-requisitos
-- **Node.js**: Versão `>= 22`
-- **npm**: Versão `>= 10`
 
-### 1. Clonar o Repositório
+- Node.js 22 ou superior.
+- npm 10 ou superior.
+
+### Passos
+
 ```bash
 git clone https://github.com/pedroiff0/devops-guide.git
 cd devops-guide
-```
-
-### 2. Instalar Dependências & Plugins
-```bash
 npm install
 npx quartz plugin install
 ```
 
-### 3. Iniciar Servidor de Desenvolvimento Local
-```bash
-npm run serve
-```
-Abra `http://localhost:8080` no navegador para explorar o jardim digital com recarregamento em tempo real (*live reload*).
+### Conferindo
 
-### 4. Compilar para Produção
 ```bash
 npm run build
 ```
-Os arquivos estáticos otimizados serão gerados na pasta `public/`, incluindo o arquivo `CNAME` para `octa.phrandrade.com`.
 
----
+Saída esperada: site estático gerado em `public/`, sem erros de build.
 
-## 📂 Estrutura do Repositório / Directory Tree
+## Como usar
 
-```text
-devops-guide/
-├── .github/
-│   ├── workflows/
-│   │   ├── deploy-gh-pages.yaml # Deploy contínuo no GitHub Pages / Custom Domain
-│   │   └── ci.yml               # Verificação de build e linter
-│   ├── ISSUE_TEMPLATE/          # Templates padronizados de Issues
-│   └── PULL_REQUEST_TEMPLATE.md # Template para Pull Requests
-├── content/                     # Vault de Conteúdo Markdown
-│   ├── index.md                 # Portal / Landing Page raiz
-│   ├── pt-br/                   # Documentações em Português do Brasil
-│   │   ├── index.md             # Hub central PT-BR
-│   │   ├── github/              # Módulo completo do Guia GitHub
-│   │   ├── docker/              # Hub Docker & Containers
-│   │   ├── cloudflare/          # Hub Cloudflare
-│   │   ├── claude/              # Hub Claude & IA
-│   │   ├── hermes/              # Hub Hermes Agent
-│   │   ├── lovable/             # Hub Lovable
-│   │   └── oceangate/           # Hub OceanGate
-│   └── en/                      # 100% Mirrored English Content
-├── local-plugins/               # Plugins locais personalizados do Quartz
-│   └── page-title-i18n/         # Título com relógio UTC-3 em tempo real
-├── quartz/                      # Código do motor Quartz v4 (Preact/TS/SCSS)
-├── skills/                      # Skills do repositório para devs e agentes IA
-│   ├── doc-authoring/           # Padrões de escrita e frontmatter
-│   ├── second-brain-graph/      # Curadoria de topologia e wikilinks
-│   ├── quartz-management/       # Operação do Quartz v4
-│   ├── git-flow-conventional-commits/ # Fluxos Git e validação
-│   ├── ci-cd-github-pages/      # Manutenção de CI/CD
-│   └── re-explained-doc-engine/ # Expansão de novos pilares
-├── scripts/
-│   ├── validate-commit-msg.sh   # Validador local de Conventional Commits
-│   └── check-i18n-mirror.py     # Verificador de simetria de slugs bilíngue
-├── static/
-│   └── CNAME                    # Apontamento para octa.phrandrade.com
-├── quartz.config.yaml           # Configuração de plugins, tema e grafo
-├── package.json
-└── README.md
+### Uso básico
+
+```bash
+npm run serve
 ```
 
----
+Abra `http://localhost:8080` para ler o site com recarregamento em tempo real.
 
-## 🛠️ Repository Skills para Agentes & Contribuidores
+### Exemplos
 
-Este repositório adota a especificação de **Skills** autocontidas para guiar agentes de IA e desenvolvedores:
+| Quero | Comando |
+| :--- | :--- |
+| Ver o site local | `npm run serve` |
+| Gerar o site de produção | `npm run build` |
+| Validar uma mensagem de commit | `bash scripts/validate-commit-msg.sh "feat: texto"` |
+| Checar a simetria PT/EN | `python3 scripts/check-i18n-mirror.py` |
 
-- [`skills/doc-authoring/SKILL.md`](./skills/doc-authoring/SKILL.md): Guia de autoria de notas, diagramas Mermaid e alertas.
-- [`skills/second-brain-graph/SKILL.md`](./skills/second-brain-graph/SKILL.md): Regras de interconexão e curadoria do grafo.
-- [`skills/quartz-management/SKILL.md`](./skills/quartz-management/SKILL.md): Manutenção do motor Quartz v4.
-- [`skills/git-flow-conventional-commits/SKILL.md`](./skills/git-flow-conventional-commits/SKILL.md): Padrões de commits e branches.
-- [`skills/ci-cd-github-pages/SKILL.md`](./skills/ci-cd-github-pages/SKILL.md): Manutenção de CI/CD e Pages.
-- [`skills/re-explained-doc-engine/SKILL.md`](./skills/re-explained-doc-engine/SKILL.md): Criação e expansão de novos módulos.
+## Personalização
 
----
+| Opção | Onde | Padrão | O que muda |
+| :--- | :--- | :--- | :--- |
+| Plugins, tema e grafo | `quartz.config.yaml` | tema do site | Aparência e comportamento do Quartz |
+| Domínio | `static/CNAME` | `octa.phrandrade.com` | Endereço de publicação |
+| Plugins locais | `local-plugins/` | título com relógio UTC-3 | Extensões do Quartz |
 
-## 🤝 Como Contribuir / Contributing
+## Como funciona
 
-Contribuições são muito bem-vindas! Seja corrigindo um erro de digitação, adicionando novos exemplos ou expandindo um pilar:
+O conteúdo é Markdown em `content/`. O Quartz o transforma em site estático e o workflow `deploy-gh-pages.yaml` publica no GitHub Pages a cada push em `main`.
 
-1. Faça um Fork do repositório.
-2. Crie uma branch para sua modificação: `git checkout -b feat/meu-novo-guia`.
-3. Siga o padrão [[skills/git-flow-conventional-commits/SKILL|Conventional Commits]]: `feat(docker): adicionar exemplo de volume`.
-4. Valide a compilação localmente com `npm run build`.
-5. Envie um Pull Request detalhado.
+```mermaid
+flowchart LR
+    A[content/ pt-br e en] --> B[Quartz v4]
+    B --> C[public/]
+    C --> D[GitHub Pages]
+    D --> E[octa.phrandrade.com]
+```
 
-Consulte [`CONTRIBUTING.md`](./CONTRIBUTING.md) e [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) para mais detalhes.
+## Trabalhando no projeto
 
----
+```bash
+npm install
+npm run build
+python3 scripts/check-i18n-mirror.py
+```
 
-## 👥 Autores & Contribuidores / Authors & Contributors
+1. Crie uma branch a partir de `main`: `git checkout -b feat/<assunto-curto>`.
+2. Commits no padrão [Conventional Commits](https://www.conventionalcommits.org/pt-br/).
+3. Todo texto novo em `pt-br` precisa do espelho em `en`.
+4. Registre a mudança na seção `Unreleased` de [CHANGELOG.md](CHANGELOG.md).
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <a href="https://github.com/pedroiff0">
-          <img src="https://github.com/pedroiff0.png?size=110" width="110px;" alt="Pedro Henrique Rocha de Andrade" style="border-radius:50%;"/><br />
-          <sub><b>Pedro Henrique Rocha de Andrade</b></sub>
-        </a><br />
-        <sub>🚀 Idealizador & Mantenedor Principal</sub><br />
-        <a href="https://phrandrade.com">🌐 phrandrade.com</a> · <a href="mailto:pedroiff0@gmail.com">✉️ Email</a>
-      </td>
-      <td align="center" width="50%">
-        <a href="https://github.com/evertonpje">
-          <img src="https://github.com/evertonpje.png?size=110" width="110px;" alt="Everton" style="border-radius:50%;"/><br />
-          <sub><b>Everton</b></sub>
-        </a><br />
-        <sub>💡 Contribuidor Principal & Co-Mantenedor</sub><br />
-        <a href="https://github.com/evertonpje">🐙 @evertonpje</a>
-      </td>
-    </tr>
-  </table>
-</div>
+## Status e próximos passos
 
----
+Estado atual: **ativo**. O pilar de GitHub está completo; os demais estão em expansão.
 
-## 📄 Licença / License
+- [x] Módulo GitHub e Git completo
+- [x] Publicação automática no GitHub Pages
+- [ ] Completar Docker, Cloudflare e Claude
+- [ ] Completar Hermes Agent, Lovable e OceanGate
 
-Distribuído sob a licença **MIT**. Consulte [`LICENSE`](./LICENSE) para mais informações.
+## Contribuindo e suporte
+
+Issues e pull requests são bem-vindos: veja [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) e [SUPPORT.md](SUPPORT.md). Vulnerabilidades seguem [SECURITY.md](SECURITY.md).
+
+## Autores
+
+## Licença
+
+MIT. Veja [LICENSE](LICENSE).
+
+Pedro Henrique Rocha de Andrade, 2026.
